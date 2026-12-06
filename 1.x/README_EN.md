@@ -1,6 +1,6 @@
 # Spring Boot Examples
 
-this is ablout learn Spring Boot Examples
+this is about learn Spring Boot Examples
 
 Demo website：http://www.ityouknow.com/
 
